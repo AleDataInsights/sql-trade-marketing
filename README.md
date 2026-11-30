@@ -229,14 +229,7 @@ SQL Server · SQL Server Management Studio (SSMS) · Git y GitHub (GitHub Deskto
 
 Trabajé con un modelo de cuatro tablas relacionadas y escribí en SQL Server las consultas del análisis, de menor a mayor complejidad, para responder cada pregunta de negocio. Validé cada resultado contra los datos cargados (por ejemplo, comprobando que las ventas netas fueran menores que las brutas, que la suma de las ventas por ciudad coincidiera con el total y que el conteo de filas fuera el esperado) y corregí errores de fórmula y de formato durante el desarrollo. Los datos son simulados y están escritos como `INSERT` fijos para que los resultados sean reproducibles.
 
-## Mejoras futuras
-
-- Separar los puntos de venta (PDV) en su propia tabla, en lugar de guardar su nombre dentro de `auditoria_pdv`.
-- Medir el desempeño de los vendedores por mes activo, para comparar de forma justa a los que dejaron de vender.
-- Agregar una tabla de fechas para facilitar el análisis por mes y trimestre.
-- Conectar la base a Power BI para construir un tablero con estos resultados.
-
 ## Autor
 
 **Diego Pérez** · Ingeniero de Sistemas · Análisis de datos
-[LinkedIn](#) · [Correo](#)
+[LinkedIn](www.linkedin.com/in/diego-perez480) · [Correo](mailto:devcode480@gmail.com)
