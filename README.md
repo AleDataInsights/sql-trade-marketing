@@ -232,4 +232,4 @@ Trabajé con un modelo de cuatro tablas relacionadas y escribí en SQL Server la
 ## Autor
 
 **Diego Pérez** · Ingeniero de Sistemas · Análisis de datos
-[LinkedIn](www.linkedin.com/in/diego-perez480) · [Correo](mailto:devcode480@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/diego-perez480) · [Correo](mailto:devcode480@gmail.com)
